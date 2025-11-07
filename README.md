@@ -56,7 +56,7 @@ Follow these steps to get the project running locally:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/alx-listing-app.git
+git clone https://github.com/Dev-Laolu/alx-listing-app.git
 cd alx-listing-app
 ```
 
@@ -158,10 +158,7 @@ You should see the default Next.js page confirming a successful setup.
 
 ---
 
-## 📁 Repository
 
-**GitHub Repository:**  
-[https://github.com/<your-username>/alx-listing-app](https://github.com/<your-username>/alx-listing-app)
 
 ---
 
