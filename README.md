@@ -1,3 +1,176 @@
+# 🏡 ALX Listing App
+
+An **Airbnb clone** project built with **Next.js**, **TypeScript**, and **Tailwind CSS**.  
+The goal of this project is to create a well-structured, scalable, and maintainable codebase for a property listing application — starting with the listing page and reusable UI components.
+
+---
+
+## 🚀 Project Objective
+
+This project sets up the **foundation** for the Airbnb clone by:
+- Creating a **Next.js** application with **TypeScript** integration.
+- Configuring **ESLint** for code consistency and quality.
+- Setting up **Tailwind CSS** for styling and responsive design.
+- Establishing a **clear folder structure** for scalability and maintainability.
+
+---
+
+## 🧱 Project Structure
+
+Below is the main directory structure for this project:
+
+```
+alx-listing-app/
+│
+├── components/
+│   └── common/
+│       ├── Button.tsx        # Reusable button component (e.g., Book Now, Details)
+│       └── Card.tsx          # Reusable card component for displaying property info
+│
+├── interfaces/
+│   └── index.ts              # TypeScript interfaces (e.g., CardProps, ButtonProps)
+│
+├── constants/
+│   └── index.ts              # Central location for constants (API URLs, config, etc.)
+│
+├── public/
+│   └── assets/               # Stores images, icons, and SVGs for the app
+│
+├── pages/
+│   └── index.tsx             # Entry point (homepage) of the Next.js app
+│
+├── styles/
+│   └── globals.css           # Global styles and Tailwind imports
+│
+├── tailwind.config.js        # Tailwind CSS configuration
+├── tsconfig.json             # TypeScript configuration
+├── package.json              # Project dependencies and scripts
+└── README.md                 # Project documentation
+```
+
+---
+
+## ⚙️ Setup & Installation
+
+Follow these steps to get the project running locally:
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/<your-username>/alx-listing-app.git
+cd alx-listing-app
+```
+
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Run the Development Server
+```bash
+npm run dev
+```
+
+### 4️⃣ Open in Browser
+Navigate to:
+```
+http://localhost:3000
+```
+
+If everything is set up correctly, your **Next.js app** should be running without errors.
+
+---
+
+## 🎨 Tailwind CSS Configuration
+
+Ensure your **`tailwind.config.js`** file includes:
+
+```js
+module.exports = {
+  content: [
+    './pages/**/*.{ts,tsx}',
+    './components/**/*.{js,ts,jsx,tsx}',
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+And your **`styles/globals.css`** should contain only:
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+---
+
+## 🧩 Components Overview
+
+### `Card.tsx`
+A reusable component for displaying property listings, including images, descriptions, and pricing.
+
+### `Button.tsx`
+A customizable button used throughout the app (e.g., for booking or viewing details).
+
+---
+
+## 🧠 Interfaces
+Defined in `interfaces/index.ts`, these TypeScript interfaces (like `CardProps` and `ButtonProps`) help ensure strong typing and predictable component behavior.
+
+---
+
+## 🔧 Constants
+Stored in `constants/index.ts`, constants like API URLs, configuration settings, and text labels are managed here for maintainability and consistency.
+
+---
+
+## 🖼️ Assets
+All images, icons, and SVGs used across the project should be placed under:
+```
+public/assets/
+```
+Organize files logically (e.g., `/images`, `/icons`, `/logos`).
+
+---
+
+## ✅ Verification
+
+Once setup is complete, verify your project runs successfully:
+```bash
+npm run dev
+```
+Then visit:
+```
+http://localhost:3000
+```
+You should see the default Next.js page confirming a successful setup.
+
+---
+
+## 📚 Technologies Used
+
+- **Next.js** (Pages Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **ESLint**
+
+---
+
+## 📁 Repository
+
+**GitHub Repository:**  
+[https://github.com/<your-username>/alx-listing-app](https://github.com/<your-username>/alx-listing-app)
+
+---
+
+### 👨‍💻 Author
+**Hopewell Olayinka Olaoluwa**  
+_Email:_ [olayinkahopewell@gmail.com](mailto:olayinkahopewell@gmail.com)  
+_Location:_ Lagos, Nigeria
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 ## Getting Started
